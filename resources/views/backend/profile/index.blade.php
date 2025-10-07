@@ -1,19 +1,22 @@
 @extends('backend.layout')
 @section('backend_data')
+
+@include('sweetalert2::index')
+
     <div class="content-wrapper">
         <!-- Content -->
         <div class="container-xxl flex-grow-1 container-p-y">
 
             <div class="row">
                 <!-- USER PROFILE -->
-                <div class="col-md-7 mb-6 h-100">
+                <div class="col-md-4 mb-6 h-100">
                     <div class="card h-100">
                         <div class="card-header">
                             <div class="card-title mb-0">
                                 <h5 class="mb-1 me-2">User Profile</h5>
                             </div>
 
-                            <div class="card-body">
+                            <div class="card-body p-0">
                                 <form action="{{ route('profile.user.info.update') }}" method="post">
                                     @csrf
                                     @method('put')
@@ -32,8 +35,44 @@
                     </div>
                 </div>
 
+                <!-- PROFILE IMAGE -->
+                <div class="col-md-4 mb-6 h-100">
+                    <div class="card h-100">
+                        <div class="card-header">
+                            <div class="card-title mb-0">
+                                <h5 class="mb-1 me-2">Profile Image</h5>
+                            </div>
+
+                            <div class="card-body p-0">
+                                <form action="{{ route('profile.profile.update') }}" method="post" class="mt-3 text-center" enctype="multipart/form-data">
+                                    @csrf
+                                    @method('put')
+
+                                    <label style="cursor: pointer" for="profile_image">
+
+                                        @if (Auth::user()->profile_image)
+                                            <img class="img-fluid" style="width: 180px" src="{{ asset('profile/' . Auth::user()->profile_image) }}" alt="">
+                                        @else
+                                            <img class="img-fluid" style="width: 180px" src="{{ asset('Images/profile.jpg') }}" alt="">
+                                        @endif
+
+                                    </label>
+
+                                    <input name="profile_image" id="profile_image" hidden type="file">
+                                    @error('profile_image')
+                                        <p class="text-danger">{{ $message }}</p>
+                                    @enderror
+
+                                    <button class="btn btn-primary mt-3 p-7" type="submit">Update Profile Image</button>
+                                </form>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
                 {{-- PSSWORD --}}
-                <div class="col-md-5 mb-6 h-100">
+                <div class="col-md-4 mb-6 h-100">
                     <div class="card h-100">
                         <div class="card-header">
                             <div class="card-title mb-0">

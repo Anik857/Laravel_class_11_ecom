@@ -1,8 +1,10 @@
 <?php
 
-use App\Http\Controllers\Backend\UserProfile\UserProfileUpdateController;
-use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Backend\Category\CategoryController;
+use App\Http\Controllers\Backend\Product\ProductController;
+use App\Http\Controllers\Backend\UserProfile\UserProfileUpdateController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -21,13 +23,32 @@ Route::middleware('auth')->group(function () {
 
 //* BACKEND
 
-Route::prefix('profile-update')->name('profile.')->group(function () {
+Route::middleware('auth')->prefix('profile-update')->name('profile.')->group(function () {
     Route::get('/index', [UserProfileUpdateController::class,'index'])->name('user.update');
     Route::put('/user-info', [UserProfileUpdateController::class,'userInfoUpdate'])->name('user.info.update');
+    Route::put('/user-profile-update', [UserProfileUpdateController::class,'userprofileUpdate'])->name('profile.update');
 });
 
 
+//* CATEGORY
 
+Route::middleware('auth')->prefix('category')->name('category.')->group(function () {
+    Route::get('/index', [CategoryController::class,'index'])->name('index');
+    Route::post('/index', [CategoryController::class,'store'])->name('store');
+    Route::get('/show', [CategoryController::class,'show'])->name('show');
+    Route::get('/edit/{id}', [CategoryController::class,'edit'])->name('edit');
+    Route::put('/update/{id}', [CategoryController::class,'update'])->name('update');
+    Route::get('/delete/{id}', [CategoryController::class,'delete'])->name('delete');
+});
+
+
+//* PRODUCT
+
+Route::middleware('auth')->prefix('product')->name('product.')->group(function () {
+    Route::get('/index', [ProductController::class,'index'])->name('index');
+    Route::get('/product.images', [ProductController::class,'productImages'])->name('product.images');
+    Route::post('/product.images.store', [ProductController::class,'storeProductImages'])->name('images.store');
+});
 
 
 
