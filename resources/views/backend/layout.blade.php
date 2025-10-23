@@ -1,19 +1,12 @@
-
 @include('sweetalert2::index')
 
 <!DOCTYPE html>
-<html
-    lang="en"
-    class="light-style layout-menu-fixed"
-    dir="ltr"
-    data-theme="theme-default"
-    data-assets-path="../assets/"
-    data-template="vertical-menu-template-free">
+<html lang="en" class="light-style layout-menu-fixed" dir="ltr" data-theme="theme-default"
+    data-assets-path="../assets/" data-template="vertical-menu-template-free">
 
 <head>
     <meta charset="utf-8" />
-    <meta
-        name="viewport"
+    <meta name="viewport"
         content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
 
     <title>
@@ -24,10 +17,7 @@
     <meta name="description" content="" />
 
     <!-- Favicon -->
-    <link
-        rel="icon"
-        type="image/x-icon"
-        href="{{ asset('assets/img/favicon/favicon.ico') }}" />
+    <link rel="icon" type="image/x-icon" href="{{ asset('assets/img/favicon/favicon.ico') }}" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,24 +30,15 @@
     <link rel="stylesheet" href="{{ asset('assets/vendor/fonts/boxicons.css') }}" />
 
     <!-- Core CSS -->
-    <link
-        rel="stylesheet"
-        href="{{ asset('assets/vendor/css/core.css') }}"
-        class="template-customizer-core-css" />
-    <link
-        rel="stylesheet"
-        href="{{ asset('assets/vendor/css/theme-default.css') }}"
+    <link rel="stylesheet" href="{{ asset('assets/vendor/css/core.css') }}" class="template-customizer-core-css" />
+    <link rel="stylesheet" href="{{ asset('assets/vendor/css/theme-default.css') }}"
         class="template-customizer-theme-css" />
     <link rel="stylesheet" href="{{ asset('assets/css/demo.css') }}" />
 
     <!-- Vendors CSS -->
-    <link
-        rel="stylesheet"
-        href="{{ asset('assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css') }}" />
+    <link rel="stylesheet" href="{{ asset('assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css') }}" />
 
-    <link
-        rel="stylesheet"
-        href="{{ asset('assets/vendor/libs/apex-charts/apex-charts.css') }}" />
+    <link rel="stylesheet" href="{{ asset('assets/vendor/libs/apex-charts/apex-charts.css') }}" />
 
     @stack('backend_css')
     <!-- Page CSS -->
@@ -76,17 +57,11 @@
         <div class="layout-container">
             <!-- Menu -->
 
-            <aside
-                id="layout-menu"
-                class="layout-menu menu-vertical menu bg-menu-theme">
+            <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
                 <div class="app-brand demo">
                     <a href="index.html" class="app-brand-link">
                         <span class="app-brand-logo demo">
-                            <svg
-                                width="25"
-                                viewBox="0 0 25 42"
-                                version="1.1"
-                                xmlns="http://www.w3.org/2000/svg"
+                            <svg width="25" viewBox="0 0 25 42" version="1.1" xmlns="http://www.w3.org/2000/svg"
                                 xmlns:xlink="http://www.w3.org/1999/xlink">
                                 <defs>
                                     <path
@@ -102,78 +77,39 @@
                                         d="M20.6,7.13333333 L25.6,13.8 C26.2627417,14.6836556 26.0836556,15.9372583 25.2,16.6 C24.8538077,16.8596443 24.4327404,17 24,17 L14,17 C12.8954305,17 12,16.1045695 12,15 C12,14.5672596 12.1403557,14.1461923 12.4,13.8 L17.4,7.13333333 C18.0627417,6.24967773 19.3163444,6.07059163 20.2,6.73333333 C20.3516113,6.84704183 20.4862915,6.981722 20.6,7.13333333 Z"
                                         id="path-5"></path>
                                 </defs>
-                                <g
-                                    id="g-app-brand"
-                                    stroke="none"
-                                    stroke-width="1"
-                                    fill="none"
-                                    fill-rule="evenodd">
-                                    <g
-                                        id="Brand-Logo"
-                                        transform="translate(-27.000000, -15.000000)">
-                                        <g
-                                            id="Icon"
-                                            transform="translate(27.000000, 15.000000)">
-                                            <g
-                                                id="Mask"
-                                                transform="translate(0.000000, 8.000000)">
-                                                <mask
-                                                    id="mask-2"
-                                                    fill="white">
-                                                    <use
-                                                        xlink:href="#path-1"></use>
+                                <g id="g-app-brand" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                    <g id="Brand-Logo" transform="translate(-27.000000, -15.000000)">
+                                        <g id="Icon" transform="translate(27.000000, 15.000000)">
+                                            <g id="Mask" transform="translate(0.000000, 8.000000)">
+                                                <mask id="mask-2" fill="white">
+                                                    <use xlink:href="#path-1"></use>
                                                 </mask>
-                                                <use
-                                                    fill="#696cff"
-                                                    xlink:href="#path-1"></use>
-                                                <g
-                                                    id="Path-3"
-                                                    mask="url(#mask-2)">
-                                                    <use
-                                                        fill="#696cff"
-                                                        xlink:href="#path-3"></use>
-                                                    <use
-                                                        fill-opacity="0.2"
-                                                        fill="#FFFFFF"
-                                                        xlink:href="#path-3"></use>
+                                                <use fill="#696cff" xlink:href="#path-1"></use>
+                                                <g id="Path-3" mask="url(#mask-2)">
+                                                    <use fill="#696cff" xlink:href="#path-3"></use>
+                                                    <use fill-opacity="0.2" fill="#FFFFFF" xlink:href="#path-3"></use>
                                                 </g>
-                                                <g
-                                                    id="Path-4"
-                                                    mask="url(#mask-2)">
-                                                    <use
-                                                        fill="#696cff"
-                                                        xlink:href="#path-4"></use>
-                                                    <use
-                                                        fill-opacity="0.2"
-                                                        fill="#FFFFFF"
-                                                        xlink:href="#path-4"></use>
+                                                <g id="Path-4" mask="url(#mask-2)">
+                                                    <use fill="#696cff" xlink:href="#path-4"></use>
+                                                    <use fill-opacity="0.2" fill="#FFFFFF" xlink:href="#path-4"></use>
                                                 </g>
                                             </g>
-                                            <g
-                                                id="Triangle"
+                                            <g id="Triangle"
                                                 transform="translate(19.000000, 11.000000) rotate(-300.000000) translate(-19.000000, -11.000000) ">
-                                                <use
-                                                    fill="#696cff"
-                                                    xlink:href="#path-5"></use>
-                                                <use
-                                                    fill-opacity="0.2"
-                                                    fill="#FFFFFF"
-                                                    xlink:href="#path-5"></use>
+                                                <use fill="#696cff" xlink:href="#path-5"></use>
+                                                <use fill-opacity="0.2" fill="#FFFFFF" xlink:href="#path-5"></use>
                                             </g>
                                         </g>
                                     </g>
                                 </g>
                             </svg>
                         </span>
-                        <span
-                            class="app-brand-text demo menu-text fw-bolder ms-2">Sneat</span>
+                        <span class="app-brand-text demo menu-text fw-bolder ms-2">Sneat</span>
                     </a>
 
-                    <a
-                        href="javascript:void(0);"
+                    <a href="javascript:void(0);"
                         class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
-                        <i
-                            class="bx bx-chevron-left bx-sm align-middle"></i>
+                        <i class="bx bx-chevron-left bx-sm align-middle"></i>
                     </a>
                 </div>
 
@@ -183,46 +119,54 @@
                     <!-- Dashboard -->
                     <li class="menu-item">
                         <a href="index.html" class="menu-link">
-                            <i
-                                class="menu-icon tf-icons bx bx-home-circle"></i>
+                            <i class="menu-icon tf-icons bx bx-home-circle"></i>
                             <div data-i18n="Analytics">Dashboard</div>
                         </a>
                     </li>
 
                     {{-- CATEGORY --}}
-                    <li class="menu-item {{ request()->routeIs('category.index') || request()->routeIs('category.show') ? 'active' : '' }}">
+                    <li
+                        class="menu-item {{ request()->routeIs('category.index') || request()->routeIs('category.show') ? 'active' : '' }}">
                         <a href="{{ route('category.index') }}" class="menu-link">
-                            <i
-                                class="menu-icon tf-icons bx bx-home-circle"></i>
+                            <i class="menu-icon tf-icons bx bx-home-circle"></i>
                             <div data-i18n="Analytics">Category</div>
                         </a>
                     </li>
 
                     <!-- Layouts -->
-                    <li class="menu-item {{ request()->routeIs('product.index') || request()->routeIs('product.product.images') ? 'active open' : '' }}">
-                        <a
-                            href="{{ route('product.index') }}"
-                            class="menu-link menu-toggle">
+                    <li
+                        class="menu-item {{ request()->routeIs('product.index') || request()->routeIs('product.show') || request()->routeIs('product.product.images') || request()->routeIs('product.images-show') || request()->routeIs('product.images-edit') ? 'active open' : '' }}">
+                        <a href="{{ route('product.index') }}" class="menu-link menu-toggle">
                             <i class="menu-icon tf-icons bx bx-layout"></i>
                             <div data-i18n="Layouts">Product</div>
                         </a>
 
                         <ul class="menu-sub">
                             <li class="menu-item {{ request()->routeIs('product.index') ? 'active' : '' }}">
-                                <a
-                                    href="{{ route('product.index') }}"
-                                    class="menu-link">
+                                <a href="{{ route('product.index') }}" class="menu-link">
                                     <div data-i18n="Without menu">
                                         Add Product +
                                     </div>
                                 </a>
                             </li>
+                            <li class="menu-item {{ request()->routeIs('product.show') ? 'active' : '' }}">
+                                <a href="{{ route('product.show') }}" class="menu-link">
+                                    <div data-i18n="Without menu">
+                                        Show All Product
+                                    </div>
+                                </a>
+                            </li>
                             <li class="menu-item {{ request()->routeIs('product.product.images') ? 'active' : '' }}">
-                                <a
-                                    href="{{ route('product.product.images') }}"
-                                    class="menu-link">
+                                <a href="{{ route('product.product.images') }}" class="menu-link">
                                     <div data-i18n="Without menu">
                                         Add Product Images +
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="menu-item {{ request()->routeIs('product.images-show') ? 'active' : '' }}">
+                                <a href="{{ route('product.images-show') }}" class="menu-link">
+                                    <div data-i18n="Without menu">
+                                        Show Product Images
                                     </div>
                                 </a>
                             </li>
@@ -237,41 +181,34 @@
             <div class="layout-page">
                 <!-- Navbar -->
 
-                <nav
-                    class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme"
+                <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme"
                     id="layout-navbar">
-                    <div
-                        class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
-                        <a
-                            class="nav-item nav-link px-0 me-xl-4"
-                            href="javascript:void(0)">
+                    <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+                        <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)">
                             <i class="bx bx-menu bx-sm"></i>
                         </a>
                     </div>
 
-                    <div
-                        class="navbar-nav-right d-flex align-items-center"
-                        id="navbar-collapse">
+                    <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
                         <!-- Search -->
                         @stack('')
                         <!-- /Search -->
 
-                        <ul
-                            class="navbar-nav flex-row align-items-center ms-auto">
+                        <ul class="navbar-nav flex-row align-items-center ms-auto">
 
                             <!-- User -->
-                            <li
-                                class="nav-item navbar-dropdown dropdown-user dropdown">
-                                <a
-                                    class="nav-link dropdown-toggle hide-arrow"
-                                    href="javascript:void(0);"
+                            <li class="nav-item navbar-dropdown dropdown-user dropdown">
+                                <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);"
                                     data-bs-toggle="dropdown">
                                     <div class="avatar avatar-online">
 
                                         @if (Auth::user()->profile_image)
-                                        <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px" src="{{ asset('profile/' . Auth::user()->profile_image) }}" alt="">
+                                            <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px"
+                                                src="{{ asset('profile/' . Auth::user()->profile_image) }}"
+                                                alt="">
                                         @else
-                                        <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px" src="{{ asset('Images/profile.jpg') }}" alt="">
+                                            <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px"
+                                                src="{{ asset('Images/profile.jpg') }}" alt="">
                                         @endif
 
                                     </div>
@@ -280,15 +217,19 @@
                                     <li>
                                         <a class="dropdown-item" href="#">
                                             <div class="d-flex">
-                                                <div
-                                                    class="flex-shrink-0 me-3">
-                                                    <div
-                                                        class="avatar avatar-online">
+                                                <div class="flex-shrink-0 me-3">
+                                                    <div class="avatar avatar-online">
 
                                                         @if (Auth::user()->profile_image)
-                                                        <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px" src="{{ asset('profile/' . Auth::user()->profile_image) }}" alt="">
+                                                            <img class="img-fluid w-px-40 h-auto rounded-circle"
+                                                                style="width: 180px"
+                                                                src="{{ asset('profile/' . Auth::user()->profile_image) }}"
+                                                                alt="">
                                                         @else
-                                                        <img class="img-fluid w-px-40 h-auto rounded-circle" style="width: 180px" src="{{ asset('Images/profile.jpg') }}" alt="">
+                                                            <img class="img-fluid w-px-40 h-auto rounded-circle"
+                                                                style="width: 180px"
+                                                                src="{{ asset('Images/profile.jpg') }}"
+                                                                alt="">
                                                         @endif
 
                                                     </div>
@@ -296,8 +237,7 @@
                                                 <div class="flex-grow-1">
                                                     <span
                                                         class="fw-semibold d-block">{{ Str::limit(Auth::user()->name, 10, '...') }}</span>
-                                                    <small
-                                                        class="text-muted">Admin</small>
+                                                    <small class="text-muted">Admin</small>
                                                 </div>
                                             </div>
                                         </a>
@@ -320,20 +260,22 @@
                                     <span>Log Out</span>
                                     </a>
                             </li> --}}
-                            <li>
-                                <form method="POST" style="display: flex; align-items: center; padding: 10px 20px;" action="{{ route('logout') }}">
-                                    @csrf
-                                    <i
-                                        class="bx bx-power-off me-2"></i>
-                                    <button type="submit" style="background: transparent; border: none; color: #697a8d;">
-                                        {{ __('Log Out') }}
-                                    </button>
-                                </form>
-                            </li>
+                                    <li>
+                                        <form method="POST"
+                                            style="display: flex; align-items: center; padding: 10px 20px;"
+                                            action="{{ route('logout') }}">
+                                            @csrf
+                                            <i class="bx bx-power-off me-2"></i>
+                                            <button type="submit"
+                                                style="background: transparent; border: none; color: #697a8d;">
+                                                {{ __('Log Out') }}
+                                            </button>
+                                        </form>
+                                    </li>
 
-                        </ul>
-                        </li>
-                        <!--/ User -->
+                                </ul>
+                            </li>
+                            <!--/ User -->
                         </ul>
                     </div>
                 </nav>

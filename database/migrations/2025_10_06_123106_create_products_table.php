@@ -17,10 +17,9 @@ return new class extends Migration
             $table->foreignId('category_id')->constrained()->onDelete('cascade');
             $table->string('slug');
             $table->float('price');
-            $table->float('discount_price');
+            $table->float('discount_price')->nullable();
             $table->boolean('status');
-            $table->boolean('feature');
-            $table->longText('description');
+            $table->longText('description')->nullable();
             $table->timestamps();
         });
     }

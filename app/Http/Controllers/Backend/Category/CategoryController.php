@@ -52,7 +52,7 @@ class CategoryController extends Controller
         Swal::success([
             'title' => 'New Category Added Successfully!',
         ]);
-        return back();
+        return redirect()->route('category.show');
     }
 
     //* SHOW
@@ -113,16 +113,9 @@ class CategoryController extends Controller
     {
         $deleteCategory = Category::find($id);
         $deleteCategory->delete();
-        // if ($deleteCategory) {
-        //     $deleteCategory->delete();
-        //     Swal::success([
-        //         'title' => 'Category Deleted Successfully!',
-        //     ]);
-        // } else {
-        //     Swal::error([
-        //         'title' => 'No Category Found!',
-        //     ]);
-        // }
+        Swal::success([
+            'title' => 'Category Deleted Successfully!',
+        ]);
         return back();
     }
 }
